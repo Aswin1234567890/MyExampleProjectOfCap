@@ -1,0 +1,12 @@
+# ### Stock
+# POST http://localhost:4004/catalog/stock
+
+### Add Review
+curl -X POST http://localhost:4004/odata/v4/catalog/addReview \
+  -H "Content-Type: application/json" \
+  -d '{
+    "movie_ID": "d1f2a3b4-0001-0000-0000-000000000001",
+    "rating": 23,
+    "comment": "Great movie!",
+    "SeatNumber": 2
+  }'
